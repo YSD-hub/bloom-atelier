@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#f7f5ed">
-<meta name="description" content="一瓶繁花 · 一张纸，一只青瓷瓶，六种手绘花材。亲手安排枝叶，收下一张自己的花笺。">
+<meta name="theme-color" content="#fffbf6">
+<meta name="description" content="一瓶繁花 · 用十二种鲜花、八种草叶和六款手绘花器，插一瓶自己的春天。">
 <title>一瓶繁花 · 花间手记</title>
 <style>
 :root{--paper:#f8f6ee;--ink:#2b392e;--muted:#626b5d;--line:#d5d5c5;--moss:#425a43;--rust:#a15b48;--serif:"Noto Serif SC","Songti SC",STSong,"SimSun",serif;--sans:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;--latin:Georgia,"Times New Roman",serif}
@@ -45,6 +45,24 @@ button{touch-action:manipulation}button>*{pointer-events:none}
 @media(hover:none){.plant:hover svg{transform:none}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;scroll-behavior:auto!important}}
 </style>
+<style>
+:root{--paper:#fffbf6;--ink:#36374d;--muted:#6d6470;--line:#e9dbd4;--rust:#ad3d5c}
+body{background:radial-gradient(ellipse at 3% 3%,#fff0ec,transparent 37%),radial-gradient(ellipse at 96% 12%,#fff9d8,transparent 40%),#fffcf8}body:before{opacity:.026}
+.bar{background:#fffcfae8}.brand strong{color:#524357}.brand-mark{color:#429773}.btn.primary{background:#ffc5b7;color:#692e44;border-color:#ecab9e;font-weight:600}.btn.primary:hover{background:#ffaf9f}
+.hero{padding-top:20px;padding-bottom:19px}.hero h1{color:#9e4261}.kicker,.catalog-top .caps{color:#a74f60}.kicker:before{border-color:#eb9186}.seal{color:#c95f63;border-color:#e38984;background:#fff0e2}.stamp{filter:saturate(1.6);opacity:.98}
+.panel{border-color:#e6d5cb;background:#fffdf9;box-shadow:0 4px 20px #874d3e05}.catalog{background:#fffdfb}.stage{background:var(--edge,#ffeadf);min-height:355px}.stage:before{background:radial-gradient(ellipse at 45% 42%,var(--light,#fffdfa),var(--edge,#ffeadf))}.stage:after{border-color:var(--rule,#e9b9ad);opacity:.72}
+.plate-heading{color:#664855}.plate-heading small,.figure,.plate-foot{color:#815f68}.count{border-color:#e8c8bb;color:#775644;background:#fffcf3d9}.count:before{background:#eb9778}
+.studio-tools{background:#fffcfa;border-color:var(--line);min-height:44px}.tool{color:#625d72}.autosave{color:#616b64}
+.catalog h2{color:#493449}.filter{border-color:#e6d4da;color:#705568}.filter[aria-pressed=true]{background:#ffdfdf;border-color:#e79aaa;color:#863b54;font-weight:600}.filter:hover:not([aria-pressed=true]){background:#fff1ed}
+.plant{background:var(--tint,#fff3ec);border-color:color-mix(in srgb,var(--chip,#df8e86) 32%,white);overflow:hidden}.plant:hover,.plant:focus-visible{background:color-mix(in srgb,var(--chip,#df8e86) 19%,white);border-color:var(--chip,#df8e86)}.plant .n{color:#756a76}.plant .plus{color:#86636d}.plant b,.vase-choice b{color:#4e4151}.plant em{color:#756675}.plant svg{height:clamp(79px,6.9vw,104px)}.plant .n{font-size:10px}.cards{align-content:stretch}.fieldnote{background:#fff1db;border-color:#f0b869;color:#775933}
+.page-row{display:flex;justify-content:space-between;align-items:center;margin-top:9px;color:#7b6877;font-size:11px;gap:6px}.page-nav{display:flex;align-items:center;gap:8px}.page-nav button{display:grid;place-items:center;width:31px;height:28px;font-size:16px;border:1px solid #e7cfd3;background:#fff5f5;border-radius:5px;color:#9b4e69}.page-nav button:disabled{opacity:.38}.page-nav span{font:italic 12px Georgia,serif}
+.vases{border-top:1px solid var(--line);padding:10px 15px 12px;background:#fffcfa}.vase-title{display:flex;align-items:baseline;gap:9px;margin-bottom:7px}.vase-title h3{font:600 16px var(--serif);color:#69475b}.vase-title small{font:9px var(--sans);letter-spacing:.15em;color:#97677a}.vase-title span{margin-left:auto;color:#806872;font-size:10px}.vase-list{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}.vase-choice{display:flex;align-items:center;justify-content:center;gap:4px;min-width:0;padding:3px;border:1px solid #ecdfe0;border-radius:5px;background:#fff8f4}.vase-choice svg{height:35px;width:33px;flex-shrink:0}.vase-choice b{font:500 11px var(--sans);white-space:nowrap}.vase-choice[aria-pressed=true]{border-color:#d48695;background:#ffe4e5}.vase-choice:hover{border-color:#d38b98}
+.swatches{display:flex;gap:2px;align-items:center;pointer-events:auto}.swatches small{font-size:10px;margin-right:4px}.swatch{background:transparent;border:0;border-radius:50%;width:26px;height:26px;padding:5px;display:grid;place-items:center}.swatch:before{content:"";width:13px;height:13px;border-radius:50%;border:1px solid #76636a5c;background:var(--dot)}.swatch[aria-pressed=true]{outline:1px solid #947082;outline-offset:-3px}.plate-foot{bottom:18px}
+@media(min-width:761px){.stage{min-height:360px}#art{max-height:none}.catalog .filters{margin:15px 0 12px}.catalog .fieldnote{margin-top:10px}}
+@media(max-width:1100px){.vase-choice{flex-direction:column;gap:0}.vase-choice b{font-size:10px}}
+@media(max-width:760px){.stage{min-height:0}.vases{padding:7px 9px 9px}.vase-list{gap:3px}.vase-choice{padding:2px 0}.vase-choice svg{height:29px;width:27px}.vase-choice b{font-size:9px}.vase-title{margin-bottom:4px}.vase-title h3{font-size:14px}.plant svg{height:74px}.plate-foot{bottom:12px}.swatches{gap:0}.swatch{width:23px;height:24px}.swatches small{font-size:8px;margin:0 2px}.hero{padding:14px 0}.page-row{margin-top:5px}.studio-tools{min-height:39px}}
+@media(max-width:380px){.swatches small{display:none}.vase-choice b{font-size:8px}}
+</style>
 </head>
 <body>
 <svg id="library" xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true"><defs id="icons">
@@ -67,11 +85,12 @@ button{touch-action:manipulation}button>*{pointer-events:none}
 <section class="studio panel" aria-label="插花台"><div class="stage"><div class="plate-head"><div class="plate-heading">插花台<i></i><small>Plate 01</small></div><span class="count" id="count"></span></div>
 <svg id="art" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 410" aria-label="插花画布。选择花枝后可拖动，或用方向键微调。">
 <g id="shadow"></g><g id="vase-back"></g><g id="stems"></g><g id="vase-front" pointer-events="none"></g></svg>
-<div class="plate-foot" aria-hidden="true"><span class="figure">Fig. 01 — Étude de fleurs</span><span class="caps">BOTANICAL PLATE &nbsp; / &nbsp; 001</span></div></div>
-<div class="studio-tools"><button id="undo" class="tool"><svg class="icon" viewBox="0 0 24 24"><use href="#i-undo"/></svg>撤销</button><button id="remove" class="tool"><svg class="icon" viewBox="0 0 24 24"><use href="#i-remove"/></svg>移除花枝</button><span class="vline"></span><button id="clear" class="tool"><svg class="icon" viewBox="0 0 24 24"><use href="#i-clear"/></svg>清空</button><span class="autosave"><svg class="icon" viewBox="0 0 24 24"><use href="#i-check"/></svg><span id="local-state">本地自动保存</span></span></div></section>
-<section class="catalog panel"><div class="catalog-top"><span class="caps">MATERIAL LIBRARY</span><span class="edition">Vol. 01</span></div><h2>花材图鉴</h2><p class="sub">轻点一株花材，加入你的花瓶。</p>
-<div class="filters" role="group" aria-label="筛选花材"><button class="filter" data-filter="all" aria-pressed="true">全部<span>06</span></button><button class="filter" data-filter="flower" aria-pressed="false">鲜花<span>04</span></button><button class="filter" data-filter="leaf" aria-pressed="false">枝叶<span>02</span></button></div>
-<div class="cards" id="cards" aria-label="可选花材"></div><aside class="fieldnote"><svg class="icon" viewBox="0 0 24 24"><use href="#i-leaf"/></svg><p><b>插花小记</b>拖动花头，可调整花枝的倾角与高低。</p></aside></section>
+<div class="plate-foot"><span class="figure" aria-hidden="true">Fig. 01 — Étude de fleurs</span><div class="swatches" id="papers" role="group" aria-label="花笺底色"></div></div></div>
+<div class="studio-tools"><button id="undo" class="tool"><svg class="icon" viewBox="0 0 24 24"><use href="#i-undo"/></svg>撤销</button><button id="remove" class="tool"><svg class="icon" viewBox="0 0 24 24"><use href="#i-remove"/></svg>移除花枝</button><span class="vline"></span><button id="clear" class="tool"><svg class="icon" viewBox="0 0 24 24"><use href="#i-clear"/></svg>清空</button><span class="autosave"><svg class="icon" viewBox="0 0 24 24"><use href="#i-check"/></svg><span id="local-state">本地自动保存</span></span></div>
+<div class="vases"><div class="vase-title"><h3>花器架</h3><small>VESSEL SHELF</small><span id="vase-name"></span></div><div class="vase-list" id="vases" role="group" aria-label="选择花器"></div></div></section>
+<section class="catalog panel"><div class="catalog-top"><span class="caps">MATERIAL LIBRARY</span><span class="edition">Vol. 02 · Spring</span></div><h2>花材图鉴</h2><p class="sub">轻点一株花材，加入你的花瓶。</p>
+<div class="filters" role="group" aria-label="筛选花材"><button class="filter" data-filter="all" aria-pressed="true">全部<span></span></button><button class="filter" data-filter="flower" aria-pressed="false">鲜花<span></span></button><button class="filter" data-filter="leaf" aria-pressed="false">草叶<span></span></button></div>
+<div class="cards" id="cards" aria-label="可选花材"></div><div class="page-row"><span id="range" aria-live="polite"></span><div class="page-nav"><button id="prev" aria-label="上一页花材">‹</button><span id="page-count"></span><button id="next" aria-label="下一页花材">›</button></div></div><aside class="fieldnote"><svg class="icon" viewBox="0 0 24 24"><use href="#i-leaf"/></svg><p><b>插花小记</b>拖动花头，可调整花枝的倾角与高低。</p></aside></section>
 </div>
 <footer><span class="sig"><i class="foot-flower">✳</i> Flora &amp; Form</span><span class="caps">花间手记 &nbsp; / &nbsp; BOTANICAL SERIES Nº 01</span></footer></main>
 <dialog id="guide" aria-labelledby="guide-title"><div class="kicker">ATELIER NOTES</div><div class="dialog-top"><h2 id="guide-title">使用指南</h2><button id="close-guide" class="btn" aria-label="关闭指南"><svg class="icon" viewBox="0 0 24 24"><use href="#i-close"/></svg></button></div><ol class="guidelist"><li>轻点图鉴里的花材。喜欢的花可以重复添加。</li><li>按住花头或花茎左右摆动，向上提或向下压。枝脚会留在瓶口。</li><li>点选一枝花后可以移除。使用键盘时，按 Tab 选枝，按方向键微调，Delete 移除。</li><li>撤销可还原上一步，包括清空。点击「保存花笺」即可下载作品图片。</li></ol><button class="btn primary" id="got-it">回到插花台</button></dialog>
@@ -82,7 +101,14 @@ const $ = id => document.getElementById(id);
 const species = [
   ['郁金香','Tulip','flower'],['洋甘菊','Chamomile','flower'],
   ['银莲花','Anemone','flower'],['波斯菊','Cosmos','flower'],
-  ['尤加利','Eucalyptus','leaf'],['蕨叶','Fern','leaf']
+  ['尤加利','Eucalyptus','leaf'],['蕨叶','Fern','leaf'],
+  ['庭院玫瑰','Garden Rose','flower'],['向日葵','Sunflower','flower'],
+  ['绣球花','Hydrangea','flower'],['薰衣草','Lavender','flower'],
+  ['虞美人','Poppy','flower'],['铃兰','Lily of the Valley','flower'],
+  ['蓝鸢尾','Iris','flower'],['马蹄莲','Calla Lily','flower'],
+  ['蒲苇','Pampas Grass','leaf'],['兔尾草','Bunny Tails','leaf'],
+  ['燕麦穗','Oat Grass','leaf'],['狼尾草','Fountain Grass','leaf'],
+  ['橄榄枝','Olive Branch','leaf'],['龟背叶','Monstera','leaf']
 ];
 const f = v => Number(v.toFixed(2));
 const seq = (n, fn) => Array.from({length:n}, (_,i)=>fn(i)).join('');
@@ -96,18 +122,18 @@ function gradient(id,colors){
   return '<linearGradient id="'+id+'" x1="0" y1=".2" x2="1" y2=".75" gradientUnits="objectBoundingBox">'+colors.map(([at,c])=>'<stop offset="'+at+'" stop-color="'+c+'"/>').join('')+'</linearGradient>';
 }
 const gradients=[
-  ['tleaf',[[0,'#596943'],[.35,'#98a17a'],[.55,'#afb590'],[1,'#69805b']]],
-  ['tulip-a',[[0,'#b46c66'],[.36,'#d9968a'],[.65,'#edbaaa'],[1,'#bf7773']]],
-  ['tulip-b',[[0,'#985e5d'],[.38,'#d48c80'],[.75,'#e9ac9c'],[1,'#ce8c81']]],
-  ['tulip-c',[[0,'#d29587'],[.27,'#edbdac'],[.62,'#e8af9f'],[1,'#b9716a']]],
-  ['euc-a',[[0,'#819783'],[.46,'#b0baa1'],[1,'#8d9e89']]],
-  ['euc-b',[[0,'#708c79'],[.55,'#a7b69d'],[1,'#92a78f']]],
-  ['euc-c',[[0,'#a0ae93'],[.55,'#c1c7a8'],[1,'#9eae96']]],
+  ['tleaf',[[0,'#599650'],[.35,'#98c76d'],[.55,'#c4dd86'],[1,'#6aaf62']]],
+  ['tulip-a',[[0,'#e94b66'],[.36,'#ff7f89'],[.65,'#ffbca3'],[1,'#f45e75']]],
+  ['tulip-b',[[0,'#c43462'],[.38,'#f65577'],[.75,'#ff9c8a'],[1,'#ed6278']]],
+  ['tulip-c',[[0,'#fa7182'],[.27,'#ffb6a5'],[.62,'#ff8c87'],[1,'#e64d75']]],
+  ['euc-a',[[0,'#54a892'],[.46,'#a5dec4'],[1,'#69b99b']]],
+  ['euc-b',[[0,'#439d90'],[.55,'#92d5bd'],[1,'#63b8a4']]],
+  ['euc-c',[[0,'#84bf9c'],[.55,'#c0e5ad'],[1,'#90cdac']]],
   ['white-petal',[[0,'#bab5aa'],[.28,'#f7f2df'],[.62,'#fff9e9'],[1,'#d9cfbd']]],
-  ['anem-petal',[[0,'#b294aa'],[.38,'#d5c3d6'],[.71,'#eee6e8'],[1,'#ad95ac']]],
-  ['cosmos-petal',[[0,'#ba818c'],[.33,'#e6adbc'],[.7,'#edc1cb'],[1,'#c48297']]],
-  ['fern-a',[[0,'#71855b'],[.4,'#9cac7e'],[1,'#5b734c']]],
-  ['porcelain',[[0,'#778e7b'],[.06,'#a6b39a'],[.18,'#c4ccb4'],[.31,'#dce1c9'],[.47,'#d1d7bf'],[.68,'#b8c6ab'],[.84,'#96ac96'],[.96,'#718e7d'],[1,'#839985']]],
+  ['anem-petal',[[0,'#9162d0'],[.38,'#bb99f2'],[.71,'#e3d6ff'],[1,'#a583df']]],
+  ['cosmos-petal',[[0,'#d94784'],[.33,'#ff85b1'],[.7,'#ffb6cb'],[1,'#df5a91']]],
+  ['fern-a',[[0,'#55a85a'],[.4,'#aedc7a'],[1,'#65a94f']]],
+  ['porcelain',[[0,'#63aa9a'],[.06,'#96d5bd'],[.18,'#bce9d6'],[.31,'#e4f8e3'],[.47,'#c6efdd'],[.68,'#a6ddca'],[.84,'#75c1b1'],[.96,'#5ca99e'],[1,'#78c1aa']]],
   ['lip',[[0,'#819a84'],[.19,'#dfe3c9'],[.55,'#ced9bf'],[.86,'#a1b39a'],[1,'#688574']]]
 ].map(([n,colors])=>gradient(n,colors)).join('');
 function stem(d,w=2.2,c='#70805a'){return line(d,'#576649',w+.55)+line(d,c,w)+line(d,'#c2c5a0',w*.24,.78)}
@@ -181,7 +207,105 @@ function fern(){
       s+=group('translate('+f(x)+' '+f(y+(side===1?-3:0))+') scale('+f(side*k)+' '+f(k)+')',pin+line('M0 0Q26-10 48-27','#536c4d',.6))}
   }return s+group('translate(4 -205) scale(.3)',gumLeaf(0,0,12,.8,1));
 }
-const drawings=[tulip(),chamomile(),anemone(),cosmos(),eucalyptus(),fern()];
+// 新花材各自有轮廓：重瓣、花盘、花球、穗状花序、钟形花和剑叶。
+const pose=(x,y,a,k,svg)=>group('translate('+f(x)+' '+f(y)+') rotate('+f(a)+') scale('+f(k)+')',svg);
+function blade(x,y,a,len,w,fill='#89c679',edge='#54875e'){
+  const d='M0 0C-'+f(w*.25)+' -9 -'+f(w)+' -'+f(len*.64)+' 0 -'+len+'Q'+f(w*1.2)+' -'+f(len*.55)+' 0 0Z';
+  return pose(x,y,a,1,path(d,fill,edge,.75)+line('M0 0Q-2 -'+f(len*.45)+' 0 -'+f(len*.94),edge,.65,.72));
+}
+function rose(){
+  let s=stem('M0 2C-7-53 4-96 1-178',2.8,'#76ab61')+blade(-2,-65,-52,47,13)+blade(0,-96,55,36,11,'#a4d57f');
+  s+=path('M-3-80l-6-9 7 4m3-31 7-8-6 13','#8dab71','#63805c',.6);
+  let head='';
+  const layers=[[8,34,'#f883a0','#ffd2d5'],[7,25,'#f66c92','#ffb7c6'],[6,16,'#e84d7f','#ff9bb3'],[4,9,'#d54470','#f881a2']];
+  layers.forEach(([n,r,color,light],j)=>{head+=seq(n,i=>group('rotate('+f(i*360/n+j*23)+') scale('+f(r/30)+')',
+    path('M-3 2C-20-3-27-21-20-28c4-5 10-2 14-5 9-6 21 1 24 8C22-11 9 0-3 2Z',color,'#b74970',.78)
+    +path('M-19-25q5-7 12-7 13-7 21 5-12-6-22 0-5 1-11 2Z',light)+line('M-15-21q11-9 22-6','#ffe1e1',.65,.8)))});
+  return s+pose(2,-179,-12,1,head);
+}
+function sunflower(){
+  let s=stem('M0 3Q-3-78 3-178',3.5,'#83b963')+blade(-1,-58,-52,59,19,'#8dc565')+blade(1,-103,53,50,17,'#b0d775');
+  let h='';for(let layer=0;layer<2;layer++)h+=seq(19,i=>group('rotate('+f(i*360/19+layer*9)+') scale('+f(1-layer*.13)+')',
+    path('M-1-5C-9-15-10-29-3-36l4-7c5 8 10 14 8 23C8-13 4-8-1-5Z',layer?'#ffd641':'#ffb72e','#db922e',.7)
+    +line('M0-11q3-12 2-26','#fff18a',1.3)));
+  h+=circle(0,0,14.8,'#a85d32')+seq(88,i=>{let a=i*2.4,r=13*Math.sqrt(i/88);return circle(Math.cos(a)*r,Math.sin(a)*r,.83,['#f7b657','#ce843b','#784f3c'][i%3])});
+  return s+pose(3,-178,7,1,h);
+}
+function hydrangea(){
+  const s=stem('M0 2C-1-65-4-111 2-176',2.7,'#8cc676')+blade(-2,-85,-52,56,22,'#84c48b')+blade(-2,-106,49,51,18,'#aed785');
+  const rnd=random(65);let h='';
+  const colors=['#638de6','#809deb','#92b7f6','#aea6ef','#8ed3f7','#bad1ff','#96a0ef'];
+  for(let i=0;i<36;i++){let a=i*2.4,r=31*Math.sqrt(i/35),x=Math.cos(a)*r,y=Math.sin(a)*r*.88;const c=colors[Math.floor(rnd()*colors.length)];
+    const florets=seq(4,j=>group('rotate('+(j*90+10)+')',path('M0 1Q-7-1-7-7q1-6 6-4 5-3 7 2C7-5 3 0 0 1Z',c,'#6484c6',.72)+line('M0 0l-1-7','#e6edff',.7)))+circle(0,0,1.8,'#fff2aa');
+    h+=pose(x,y,rnd()*85,.73+rnd()*.42,florets)}
+  return s+pose(2,-176,-5,1,h);
+}
+function lavender(){
+  let s=blade(0,-45,-28,54,5,'#96c292')+blade(0,-60,32,51,4,'#a9d3a2');
+  for(const [x,y,a,k] of [[-21,-145,-15,.85],[24,-156,17,.87],[1,-170,4,1]]){
+    s+=stem('M0 2Q'+f(x*.45)+' -91 '+x+' '+y,1.7,'#91ae78');
+    let spr=stem('M0 4Q0-13 1-42',1.2);
+    for(let i=0;i<6;i++)for(const side of [-1,1]){
+      const z=1-i*.095;spr+=pose(0,-i*6.7,side*37,z,path('M0 2C-5-1-7-8-4-13c2-3 3 0 4-3 6 4 6 14 0 18Z',i%2?'#a68beb':'#8764c7','#7353a9',.75)+line('M-2-7l1-4','#e9cfff',1.2))}
+    s+=pose(x,y,a,k,spr);
+  }return s;
+}
+function poppy(){
+  const s=stem('M0 1C-10-65 5-118 2-177',2,'#85a863')+stem('M-2-74C-29-131-41-154-47-132',1.4)+pose(-46,-128,9,1,oval(0,0,5,9,'#a1c475','stroke="#6f995c" stroke-width=".8"'))+dividedLeaf(-2,-63,42,.75);
+  return s+pose(2,-173,-11,1,seq(6,i=>group('rotate('+(i*60+8)+')',path('M0 2C-13 0-28-11-24-24c2-8 8-7 12-11 6-4 8 0 13-2 9-4 17 4 19 12C24-13 11-3 0 2Z',['#ff7665','#ff925c','#fb614e'][i%3],'#d95749',.7)+seq(3,j=>line('M0-2Q'+(j*5-7)+'-12 '+(j*8-12)+'-27','#ffbb91',.75))))+seq(19,i=>group('rotate('+(i*19)+')',line('M0-2l1-6','#674a45',1.2)+circle(1,-8,1.1,'#66514a')))+circle(0,0,4,'#a1b473'));
+}
+function lilyValley(){
+  let s=blade(0,-10,-17,141,22,'#83c478')+blade(0,-15,21,126,19,'#a8d476')+stem('M0 2C-2-80-18-165-8-190S24-216 35-198',1.9,'#79aa6b');
+  const bell=path('M-6-4Q-4-14 2-11q7 1 6 11 0 4 3 8-4 2-6-1-3 5-6 1-3 3-6 0-3 2-5 0 4-6 6-12Z','#fffeeb','#88b699',.95)+line('M-4 2q1-7 4-10','#c3dec1',.9);
+  [[-10,-144,13,-144],[-12,-162,10,-166],[-10,-182,12,-187],[-3,-198,19,-202],[12,-204,31,-201],[25,-205,39,-194]].forEach(([x,y,ex,ey],i)=>{s+=line('M'+x+' '+y+'Q'+ex+' '+(ey-16)+' '+ex+' '+ey,'#79a979',1.1)+pose(ex,ey+5,-11+i*6,.96-i*.045,bell)});return s;
+}
+function iris(){
+  let s=stem('M0 4Q-1-83 0-177',2.8,'#79b475')+blade(-1,-21,-13,142,7,'#87c9a0')+blade(1,-35,19,122,8,'#70b9a0');
+  let h='';for(const a of [-34,5,38])h+=pose(0,2,a,.96,path('M0 1C-7-6-14-18-10-35q1-6 6-7 3-4 6-1 8-2 10 6C16-18 8-7 0 1Z','#9899ed','#6c70bb',.86)+line('M-1-2q4-20 1-34','#d9d5ff',1.3));
+  for(const a of [-78,0,76])h+=pose(0,-2,a,1,path('M-2-3C-13 1-21 15-16 24c3 6 8 3 12 7 4-5 13-3 15-10C15 11 9 2 2-3Z','#6787df','#586db4',.9)+path('M-3 0q-5 8-3 15l5-5 4 3q1-8-2-14Z','#ffdb63')+line('M-6 17l-5 5m9-7-1 7m5-8 4 4','#d2d6ff',.9));
+  return s+pose(0,-177,4,1,h);
+}
+function calla(){
+  return stem('M0 2Q-1-72 3-165',3.5,'#96c16d')+blade(0,-42,-24,91,19,'#8cc878')+pose(3,-152,11,1,
+    path('M0 3C-6-11-23-20-23-39c-1-13 7-19 18-20 14 0 26-4 31-15-1 15-3 28-7 40C14-14 4-5 0 3Z','#ffcc78','#dfa269',1)
+    +path('M0 1C-3-15-14-29-15-42Q-7-53 8-51q8 1 14-9C14-34 10-12 0 1Z','#ffe9a4','#ebb377',.72)
+    +path('M0-18c1-15 1-25 5-31 5-3 6 1 5 7l-6 26Z','#f6ad32','#cb892a',.65)
+    +path('M0 3c-3-13-13-28-22-36 10 4 19 4 28-1C3-23 2-9 0 3Z','#ffe6b4','#e3ae76',.68));
+}
+function plume(kind){
+  const bunny=kind==='bunny',pink=kind==='fountain';
+  const shoots=bunny?[[-21,-165,-13,.78],[17,-143,18,.8],[4,-195,6,.95]]:pink?[[-17,-152,-30,.85],[21,-166,27,.87],[1,-190,8,.95]]:[[-12,-148,-14,.86],[15,-169,16,.82],[1,-181,-2,1]];
+  let s=blade(0,-12,-32,94,4,'#aeca79')+blade(0,-26,31,103,4,'#c5cb83');
+  const r=random(bunny?14:pink?41:25);
+  shoots.forEach(([x,y,a,k])=>{
+    s+=stem('M0 3Q'+f(x*.22)+' -92 '+x+' '+y,1.4,bunny?'#c3b779':'#a5b377');
+    let h='';if(bunny){h+=oval(0,-6,8,16,'#f4d2b6','stroke="#c49c83" stroke-width=".7"');
+      h+=seq(82,()=>{const t=r(),q=r()*2-1,xx=q*8*Math.sin(Math.PI*t),yy=9-31*t;return line('M'+f(xx)+' '+f(yy)+'l'+f(q*3)+' -'+f(2+r()*5),r()>.46?'#fff0d5':'#d3ac96',.68)})}
+    else{const count=pink?124:210;h+=seq(count,i=>{const t=i/count,side=i%2?1:-1,y0=12-43*t;
+      const w=(pink?10:18)*(Math.sin(Math.PI*t)**.65+.16)*(.56+.44*r()),tip=y0-(pink?6:13)-r()*12;
+      const col=pink?['#b86b96','#df9cab','#f3bab3']:['#efc28b','#f8dca2','#d7a76c','#ffe8b9'];
+      return line('M0 '+f(y0)+'Q'+f(side*w*.7)+' '+f(y0-3)+' '+f(side*w)+' '+f(tip),col[i%col.length],pink?.85:.95,.96)})}
+    s+=pose(x,y,a,k,h)
+  });return s;
+}
+function oats(){
+  let s=stem('M0 1Q-5-98 2-206',1.7,'#aaad67')+blade(0,-28,-21,84,4,'#b3c27a');
+  [[-2,-92,-25,-117],[-2,-119,28,-140],[-1,-144,-23,-161],[0,-164,20,-184],[1,-184,-10,-197],[2,-202,9,-209]].forEach(([x,y,ex,ey],i)=>{
+    s+=line('M'+x+' '+y+'Q'+ex+' '+(ey-17)+' '+ex+' '+ey,'#9ca65e',1.2);
+    for(let j=0;j<3;j++)s+=pose(ex+j*2,ey+j*3,(j-1)*16,1-i*.055,path('M0-3Q-10 8-3 22l4 8c-1-13 8-18 3-28Z',['#ecd47a','#d6b963','#f9dd8b'][j],'#b89952',.7)+line('M0 0q-2 10 1 24','#fff1af',.9));
+  });return s;
+}
+function olive(){
+  let s=stem('M0 4Q-4-98 5-202',2.4,'#a79e76');
+  for(let i=0;i<13;i++){const y=-41-i*12,x=-1+Math.max(0,i-6)*.72,side=i%2?1:-1;
+    s+=blade(x,y,side*(48+i%3*9),45-i*1.6,8-i*.18,i%3?'#a1bb78':'#c7d29d','#75895d');
+    if([2,5,8].includes(i))s+=pose(x+side*5,y-4,side*19,1,oval(0,0,4.1,6.1,i===5?'#809353':'#826c92')+line('M-1-2l.5-1','#dfd9c1',.8))}
+  return s;
+}
+function monstera(){return stem('M0 2Q3-69 0-116',3,'#70a972')+pose(0,-159,-12,1,
+  path('M0 50C-20 38-40 17-40-3q-1-8 1-15l16 18-13-28q5-12 12-15l14 24-9-29q10-9 17-3l4 8q11-18 20-14l-5 27 12-23q11 5 13 16L22-14l23-15q5 17 0 25L24 6l19-4C36 25 19 41 0 50Z M-20-6q-8-10-10-13 2 12 10 17Z M13 15q9-11 17-13-10 10-17 15Z','#50bd91','#328d76',1.05,'fill-rule="evenodd"')+
+  line('M0 48Q4-1 2-41M2 25l-24-22m25 7 23-25M2-6l-14-24','#b2e3aa',1.2));}
+const drawings=[tulip(),chamomile(),anemone(),cosmos(),eucalyptus(),fern(),rose(),sunflower(),hydrangea(),lavender(),poppy(),lilyValley(),iris(),calla(),plume('pampas'),plume('bunny'),oats(),plume('fountain'),olive(),monstera()];
 const vaseD='M292 251C294 259 295 266 292 273C288 282 269 287 262 304C253 325 263 346 279 356Q289 363 292 364Q310 369 329 364C334 360 350 355 358 342C368 327 365 311 358 298C350 284 331 280 329 272Q326 262 329 251Z';
 const vesselDefs='<clipPath id="glaze-clip"><path d="'+vaseD+'"/></clipPath><radialGradient id="table-shadow"><stop stop-color="#6d765d" stop-opacity=".30"/><stop offset=".56" stop-color="#878972" stop-opacity=".14"/><stop offset="1" stop-color="#97977c" stop-opacity="0"/></radialGradient>';
 $('botany').innerHTML=gradients+vesselDefs+drawings.map((s,i)=>'<g id="plant-'+i+'">'+s+'</g>').join('');
@@ -202,20 +326,91 @@ function setVase(){
   $('vase-front').innerHTML=s;
 }
 setVase();
+// 所有瓶口共用同一插枝原点；瓶身、瓶沿和投影分别绘制，换瓶不改花枝位置。
+const vessels=[
+  ['薄荷青瓷','mint',20,366,'#66ab94','#ecffef','#a2dec4',''],
+  ['蜜桃水壶','peach',20,361,'#cd766c','#ffe0b7','#ffad98','M290 251q5 19-9 30-24 19-20 46 4 26 28 31 20 6 43 0c25-6 34-38 21-61-6-12-21-20-25-27l3-19Z'],
+  ['晴蓝玻璃','blue',19,365,'#649dbd','#eeffff','#a2d9ec','M291 251l3 29-20 22-2 52q0 9 12 10h52q12-1 12-10l-2-52-20-22 3-29Z'],
+  ['柠檬条纹','lemon',29,356,'#cc9953','#fff6b4','#ffdc71','M281 251q-6 10-3 28l5 70q0 7 9 8h36q9-1 9-8l5-70q3-18-3-28Z'],
+  ['紫晶棱瓶','violet',17,360,'#9978bb','#f1d9ff','#c8a6e6','M293 251l-4 20-20 25 8 47 19 17h28l19-17 8-47-20-25-4-20Z'],
+  ['珊瑚高足盘','coral',56,344,'#c57575','#ffe0c8','#ffa792','M254 251q2 30 33 44 13 6 17 7l-2 24-15 9q-5 4 0 7 22 5 46 0 5-3 0-7l-15-9-2-24q46-12 50-51Z']
+];
+const papers=[
+  ['蜜桃晨光','#fffdfa','#ffe9df','#e6b3aa','#ffbdab'],
+  ['薄荷晴空','#fdfffb','#ddf5ec','#a6d8c9','#a2e3ce'],
+  ['奶油柠檬','#fffef9','#fff2c4','#e5cb83','#ffe18c'],
+  ['丁香花雾','#fffcff','#ede5ff','#c9b5e5','#ceb6f3']
+];
+function buildVessels(){
+  let defs='';
+  vessels.forEach(([name,tag,rx,bottom,edge,light,mid,d],i)=>{
+    let back,front;
+    if(i===0){back=$('vase-back').innerHTML;front=$('vase-front').innerHTML}
+    else{
+      const id='glaze-'+tag;
+      defs+=gradient(id,[[0,edge],[.17,mid],[.32,light],[.55,mid],[.76,mid],[1,edge]])+'<clipPath id="cut-'+tag+'">'+path(d,'white')+'</clipPath>';
+      back=oval(310,251,rx,4.1,mid,'stroke="'+edge+'" stroke-width=".95"')+oval(310,250.5,rx-2,2.65,edge);
+      front=path(d,'url(#'+id+')',edge,1.1);
+      let ornament='';
+      if(tag==='peach'){
+        back+=path('M329 278q37-16 40 9 4 26-18 37l-2-9q18-12 13-28-4-10-28-1Z',mid,edge,1.1);
+        ornament+=line('M271 313q-3 20 8 30',light,2.6)+seq(14,j=>circle(277+j*5,334+3*Math.sin(j*.5),1,'#ffe9be'));
+        ornament+=pose(309,315,-10,1,seq(6,j=>group('rotate('+(j*60)+')',oval(0,-5,2.7,5,'#fff1df')))+circle(0,0,2.5,'#efbc59'));
+      }else if(tag==='blue'){
+        ornament+=path('M272 322q17-3 36 0t39 0v40h-77Z','#9edbeb','none',0,'opacity=".46"')+line('M274 322q14-3 33 0t39 0','#73b5ce',.8);
+        ornament+=seq(6,j=>line('M'+(279+j*12)+' 305l-1 50',j%2?edge:'#ffffff',j%2?.85:2,.67))+line('M297 256v21l-14 19','#ffffff',2.2);
+      }else if(tag==='lemon'){
+        ornament+=seq(8,j=>line('M'+(275+j*10)+' 249q-4 41 2 108',j%2?'#fffbe7':'#f8b75c',j%2?4.5:1.3,.86));
+        ornament+=line('M278 262q32 5 64 0M282 348q26 4 56 0','#ddab65',1.5);
+      }else if(tag==='violet'){
+        ornament+=path('M289 271l7 23 1 65-20-16-8-47Z','#b79ada')+path('M296 294l14-23 14 23-5 65h-22Z','#e5c6f3')+path('M324 294l27 2-8 47-24 16Z','#b099d8');
+        ornament+=line('M269 296l27-2 14-23 14 23 27 2m-55-2 1 65m27-65-5 65','#f6e7ff',1.1);
+      }else{
+        ornament+=seq(10,j=>line('M'+(259+j*11)+' 255q4 19 13 32','#ffdec6',1.15,.9));
+        ornament+=line('M269 276q42 13 82 0M287 337q23 5 47 0','#d58483',1.5);
+      }
+      front+='<g clip-path="url(#cut-'+tag+')">'+ornament+'</g>'+path('M'+(310-rx)+' 251q'+rx+' 6 '+2*rx+' 0l-1 3q-'+(rx-1)+' 6 -'+(2*rx-2)+' 0Z',mid,edge,.8)+line('M'+(312-rx)+' 251.5q'+(rx-2)+' 4 '+(2*rx-4)+' 0',light,1.05);
+    }
+    defs+='<g id="vback-'+i+'">'+back+'</g><g id="vfront-'+i+'">'+front+'</g>';
+  });
+  $('botany').insertAdjacentHTML('beforeend',defs);
+}
+buildVessels();
+let vaseIndex=0,paperIndex=0;
+const reference=(id)=>'<use href="#'+id+'"/>';
+function dressStage(){
+  const [name,,,floor]=vessels[vaseIndex],pa=papers[paperIndex],st=document.querySelector('.stage');
+  $('vase-back').innerHTML=reference('vback-'+vaseIndex);$('vase-front').innerHTML=reference('vfront-'+vaseIndex);
+  $('shadow').innerHTML=oval(316,floor,72,8,'url(#table-shadow)')+oval(311,floor,37,2.8,'url(#table-shadow)');
+  $('vase-name').textContent='当前 · '+name;
+  ['--light','--edge','--rule'].forEach((key,j)=>st.style.setProperty(key,pa[j+1]));
+  document.querySelectorAll('[data-vase]').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.vase===vaseIndex)));
+  document.querySelectorAll('[data-paper]').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.paper===paperIndex)));
+}
+$('vases').innerHTML=vessels.map(([name],i)=>'<button class="vase-choice" data-vase="'+i+'" aria-label="换用'+name+'"><svg viewBox="237 240 146 136" aria-hidden="true">'+reference('vback-'+i)+reference('vfront-'+i)+'</svg><b>'+name+'</b></button>').join('');
+$('papers').innerHTML='<small>花笺底色</small>'+papers.map(([name,,,,dot],i)=>'<button class="swatch" data-paper="'+i+'" style="--dot:'+dot+'" title="'+name+'" aria-label="'+name+'底色"></button>').join('');
 const ns='http://www.w3.org/2000/svg', art=$('art'), stems=$('stems');
 const storageKey='bloom-atelier:arrangement:v1';
 const clamp=(n,min,max)=>Math.min(max,Math.max(min,n));
 const degrees=Math.PI/180;
 const initial=[
-  {id:1,type:4,angle:25,length:182,base:4},
-  {id:2,type:0,angle:-13,length:200,base:-3}
+  {id:1,type:4,angle:37,length:169,base:4},
+  {id:3,type:15,angle:-35,length:178,base:-7},
+  {id:4,type:7,angle:2,length:211,base:1},
+  {id:5,type:8,angle:20,length:145,base:5},
+  {id:2,type:0,angle:-16,length:190,base:-3}
 ];
-let branches=structuredClone(initial), chosen=null, history=[], drag=null, nextId=3;
-let cachedFilter='all', toastTimer, saving=false, canStore=true;
+let branches=structuredClone(initial), chosen=null, history=[], drag=null, nextId=6;
+let cachedFilter='all', libraryPage=0, toastTimer, saving=false, canStore=true;
 // 保存前限制数据范围；清空后的空数组也是有效作品。
-function valid(b){return b&&Number.isSafeInteger(b.id)&&b.id>0&&Number.isInteger(b.type)&&b.type>=0&&b.type<6
+function valid(b){return b&&Number.isSafeInteger(b.id)&&b.id>0&&Number.isInteger(b.type)&&b.type>=0&&b.type<species.length
   &&Number.isFinite(b.angle)&&Math.abs(b.angle)<=54&&Number.isFinite(b.length)&&b.length>=103&&b.length<=224
   &&Number.isFinite(b.base)&&Math.abs(b.base)<=10}
+try{
+  const style=JSON.parse(localStorage.getItem(storageKey+':style')||'{}');
+  if(Number.isInteger(style?.vase)&&vessels[style.vase])vaseIndex=style.vase;
+  if(Number.isInteger(style?.paper)&&papers[style.paper])paperIndex=style.paper;
+}catch{}
 try{
   const raw=localStorage.getItem(storageKey);
   if(raw!==null){const saved=JSON.parse(raw);
@@ -225,12 +420,12 @@ try{
   }
 }catch{canStore=false}
 function persist(){
-  try{localStorage.setItem(storageKey,JSON.stringify(branches));canStore=true}catch{canStore=false}
+  try{localStorage.setItem(storageKey,JSON.stringify(branches));localStorage.setItem(storageKey+':style',JSON.stringify({vase:vaseIndex,paper:paperIndex}));canStore=true}catch{canStore=false}
   $('local-state').textContent=canStore?'本地自动保存':'本次会话保存';
 }
 function say(msg){clearTimeout(toastTimer);$('toast').textContent=msg;$('toast').classList.add('show');toastTimer=setTimeout(()=>$('toast').classList.remove('show'),1750)}
-function checkpoint(before=JSON.stringify(branches)){
-  history.push([before,chosen]);if(history.length>60)history.shift();
+function checkpoint(before=JSON.stringify(branches),previous=chosen){
+  history.push([before,previous,vaseIndex,paperIndex]);if(history.length>60)history.shift();
 }
 function getBranch(){return branches.find(b=>b.id===chosen)}
 const branchTransform=b=>'translate('+f(310+b.base)+' 251) rotate('+f(b.angle)+') scale('+f(b.length/216)+')';
@@ -251,11 +446,20 @@ function render(focusId=null){
     +'<circle class="pick-ring" data-guide="" cx="0" cy="-20" r="9" fill="none" stroke="#7c7657" stroke-dasharray="2 3"/></g>').join('');
   sync();if(focusId!==null)nodeFor(focusId)?.focus({preventScroll:true});
 }
+const libraryOrder=[0,7,8,6,9,12,1,3,10,2,11,13,4,15,17,19,14,5,16,18];
+const chipColors=['#f2939c','#efc36a','#b59fe3','#ee96bc','#85cdbb','#a5d08a','#ef9fb4','#f1c15d','#9abbee','#b5a3e4','#f3a084','#bad4a6','#a2a9e5','#efc77e','#e9c99a','#e8c2ad','#d9c882','#d5a1bb','#b4c88d','#7ac6ac'];
 function drawCards(){
-  $('cards').innerHTML=species.map(([cn,en,category],i)=>cachedFilter!=='all'&&category!==cachedFilter?'':'<button class="plant" data-type="'+i+'" aria-label="添加'+cn+'"><span class="n">0'+(i+1)+'</span><span class="plus" aria-hidden="true">+</span>'
-    +'<svg viewBox="-86 -229 172 237" aria-hidden="true"><use href="#plant-'+i+'" transform="rotate('+[15,-12,11,-15,19,-19][i]+' 0 -109)"/></svg><b>'+cn+'</b><em lang="en">'+en+'</em></button>').join('');
+  const items=libraryOrder.filter(i=>cachedFilter==='all'||species[i][2]===cachedFilter);
+  const pages=Math.ceil(items.length/6),start=libraryPage*6;
+  $('cards').innerHTML=items.slice(start,start+6).map(i=>{
+    const [cn,en]=species[i],chip=chipColors[i],num=String(libraryOrder.indexOf(i)+1).padStart(2,'0');
+    return '<button class="plant" data-type="'+i+'" style="--chip:'+chip+';--tint:color-mix(in srgb,'+chip+' 15%,white)" aria-label="添加'+cn+'"><span class="n">'+num+'</span><span class="plus" aria-hidden="true">+</span>'
+    +'<svg viewBox="-86 -229 172 237" aria-hidden="true"><use href="#plant-'+i+'" transform="rotate('+[11,-8,9,-9,12,-12][i%6]+' 0 -109)"/></svg><b>'+cn+'</b><em lang="en">'+en+'</em></button>'}).join('');
+  $('range').textContent='第 '+(start+1)+'–'+Math.min(start+6,items.length)+' 款，共 '+items.length+' 款';
+  $('page-count').textContent=(libraryPage+1)+' / '+pages;$('prev').disabled=!libraryPage;$('next').disabled=libraryPage===pages-1;
   $('cards').scrollLeft=0;
 }
+$('prev').onclick=()=>{libraryPage--;drawCards()};$('next').onclick=()=>{libraryPage++;drawCards()};
 function add(type){
   if(branches.length>=96){say('花瓶已满，请先移除一枝');return}
   checkpoint();const id=nextId++,angles=[-28,15,-7,35,-37,6,-18,26];
@@ -264,11 +468,15 @@ function add(type){
 }
 function removeBranch(){if(!getBranch())return;const i=branches.findIndex(b=>b.id===chosen);checkpoint();
   branches.splice(i,1);chosen=branches[Math.min(i,branches.length-1)]?.id??null;render();persist();say('已移除花枝')}
-function undo(){if(!history.length)return;const [last,prev]=history.pop();branches=JSON.parse(last);chosen=branches.some(b=>b.id===prev)?prev:null;render();persist();say('已撤销上一步')}
+function undo(){if(!history.length)return;const [last,prev,vase,paper]=history.pop();branches=JSON.parse(last);chosen=branches.some(b=>b.id===prev)?prev:null;vaseIndex=vase;paperIndex=paper;dressStage();render();persist();say('已撤销上一步')}
+$('vases').addEventListener('click',e=>{const b=e.target.closest('[data-vase]');if(!b||+b.dataset.vase===vaseIndex)return;checkpoint();vaseIndex=+b.dataset.vase;dressStage();sync();persist();say('已换用'+vessels[vaseIndex][0])});
+$('papers').addEventListener('click',e=>{const b=e.target.closest('[data-paper]');if(!b||+b.dataset.paper===paperIndex)return;checkpoint();paperIndex=+b.dataset.paper;dressStage();sync();persist();say('底色 · '+papers[paperIndex][0])});
 $('cards').addEventListener('click',e=>{const btn=e.target.closest('.plant');if(btn)add(Number(btn.dataset.type))});
-document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>{
-  cachedFilter=btn.dataset.filter;document.querySelectorAll('.filter').forEach(el=>el.setAttribute('aria-pressed',String(el===btn)));drawCards();
-}));
+document.querySelectorAll('.filter').forEach(btn=>{
+  const category=btn.dataset.filter;
+  btn.querySelector('span').textContent=String(species.filter(s=>category==='all'||s[2]===category).length).padStart(2,'0');
+  btn.addEventListener('click',()=>{cachedFilter=category;libraryPage=0;document.querySelectorAll('.filter').forEach(el=>el.setAttribute('aria-pressed',String(el===btn)));drawCards()});
+});
 $('remove').addEventListener('click',removeBranch);$('undo').addEventListener('click',undo);
 $('clear').addEventListener('click',()=>{if(!branches.length)return;checkpoint();branches=[];chosen=null;render();persist();say('已清空花瓶，可撤销还原')});
 function localPoint(e){return new DOMPoint(e.clientX,e.clientY).matrixTransform(art.getScreenCTM().inverse())}
@@ -298,7 +506,7 @@ function finishDrag(e,abort=false){
   if(art.hasPointerCapture(e.pointerId))art.releasePointerCapture(e.pointerId);
   nodeFor(d.id)?.classList.remove('dragging');
   if(abort){branches=JSON.parse(d.before);render();return}
-  if(d.moved&&d.before!==JSON.stringify(branches)){history.push([d.before,d.prev]);if(history.length>60)history.shift();persist()}
+  if(d.moved&&d.before!==JSON.stringify(branches)){checkpoint(d.before,d.prev);persist()}
   sync();
 }
 art.addEventListener('pointerup',e=>finishDrag(e));art.addEventListener('pointercancel',e=>finishDrag(e,true));
@@ -327,7 +535,8 @@ async function saveCard(){
     const out=document.createElementNS(ns,'svg');out.setAttribute('width','1200');out.setAttribute('height','1500');out.setAttribute('viewBox','62 -97 496 620');
     const defs=$('botany').cloneNode(true);defs.removeAttribute('id');out.append(defs);
     const bg=document.createElementNS(ns,'g');
-    bg.innerHTML='<defs><radialGradient id="paper-bg"><stop stop-color="#fbf7e9"/><stop offset="1" stop-color="#eee9d7"/></radialGradient></defs><rect x="62" y="-97" width="496" height="620" fill="url(#paper-bg)"/><rect x="77" y="-82" width="466" height="590" fill="none" stroke="#aaa991" stroke-width=".65"/>';
+    const [,light,edge,rule]=papers[paperIndex];
+    bg.innerHTML='<defs><radialGradient id="paper-bg"><stop stop-color="'+light+'"/><stop offset="1" stop-color="'+edge+'"/></radialGradient></defs><rect x="62" y="-97" width="496" height="620" fill="url(#paper-bg)"/><rect x="77" y="-82" width="466" height="590" fill="none" stroke="'+rule+'" stroke-width=".65"/>';
     out.append(bg);for(const id of ['shadow','vase-back','stems','vase-front']){const g=$(id).cloneNode(true);g.querySelectorAll('[data-guide],path[stroke="transparent"]').forEach(n=>n.remove());out.append(g)}
     const xml=new XMLSerializer().serializeToString(out);src=URL.createObjectURL(new Blob([xml],{type:'image/svg+xml;charset=utf-8'}));
     const img=new Image();await new Promise((ok,fail)=>{img.onload=ok;img.onerror=fail;img.src=src});
@@ -356,6 +565,6 @@ document.addEventListener('touchend',e=>{
     e.preventDefault();hit.button.click();
   }
 },{passive:false});
-drawCards();render();
+dressStage();drawCards();render();
 </script>
 </body></html>
